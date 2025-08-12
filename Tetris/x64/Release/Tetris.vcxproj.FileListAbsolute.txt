@@ -1,0 +1,3 @@
+F:\Games\C++\Tetris\x64\Release\raylib.dll
+F:\Games\C++\Tetris\x64\Release\glfw3.dll
+F:\Games\C++\Tetris\Tetris\x64\Release\Tetris.vcxproj.Up2Date
